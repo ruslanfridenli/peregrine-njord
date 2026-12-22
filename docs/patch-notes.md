@@ -138,3 +138,4 @@
 - patch 49 — peregrine njord — unit forge
 - patch 50 — peregrine njord — unit forge
 - patch 51 — peregrine njord — unit forge
+- patch 52 — peregrine njord — unit forge
